@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|d:\\kuliah\\kpl\\md4\\jurnal\\md4_103022400096_rwb\\md4_103022400096_rwb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|solutionrelative:md4_103022400096_rwb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|d:\\kuliah\\kpl\\md4\\jurnal\\md4_103022400096_rwb\\md4_103022400096_rwb\\mesinkopi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|solutionrelative:md4_103022400096_rwb\\mesinkopi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|d:\\kuliah\\kpl\\md4\\jurnal\\md4_103022400096_rwb\\md4_103022400096_rwb\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C90B4FE-7B74-41A7-B0A7-25BE494AA2E2}|MD4_103022400096_RWB\\MD4_103022400096_RWB.csproj|solutionrelative:md4_103022400096_rwb\\kodepaket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MesinKopi.cs",
+              "DocumentMoniker": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\MesinKopi.cs",
+              "RelativeDocumentMoniker": "MD4_103022400096_RWB\\MesinKopi.cs",
+              "ToolTip": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\MesinKopi.cs",
+              "RelativeToolTip": "MD4_103022400096_RWB\\MesinKopi.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAwwDMAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T00:59:54.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "KodePaket.cs",
+              "DocumentMoniker": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\KodePaket.cs",
+              "RelativeDocumentMoniker": "MD4_103022400096_RWB\\KodePaket.cs",
+              "ToolTip": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\KodePaket.cs",
+              "RelativeToolTip": "MD4_103022400096_RWB\\KodePaket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T00:55:20.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\Program.cs",
+              "RelativeDocumentMoniker": "MD4_103022400096_RWB\\Program.cs",
+              "ToolTip": "D:\\KULIAH\\KPL\\MD4\\Jurnal\\MD4_103022400096_RWB\\MD4_103022400096_RWB\\Program.cs",
+              "RelativeToolTip": "MD4_103022400096_RWB\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-28T00:44:23.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
